@@ -1,0 +1,41 @@
+{
+  "authorization": "NOT_AUTHORIZED",
+  "changed_amount_same_revision": "operation_hash mismatch",
+  "changed_revision": "revision mismatch",
+  "duplicate": "duplicate: previously accepted; no new acceptance",
+  "mock_record": {
+    "action_reference_hash": "2339f65f8a41d409763fb5fea68db202080de3aa67df8701da590ad0beb496f9",
+    "answer": {
+      "outcome": "yes"
+    },
+    "aud": "https://shop.example",
+    "binding_profile": "synthetic-dual-reference-v1",
+    "expires_at": "2026-12-29T16:05:00Z",
+    "iat": 1798560000,
+    "iss": "https://verifier.example",
+    "mock": true,
+    "nonce": "n_synth1",
+    "operation_hash": "uKQpTkW6F3bq0euM0Y_VuhpTSCyoiRFLiG9pJTMhrWQ",
+    "operation_id": "fresh_mock_order",
+    "requested_at": 1798559990,
+    "revision": "fresh_rev1",
+    "sub": "acct_synth"
+  },
+  "note": "mock signature checks only; no real user approval or payment",
+  "original_verification": "accepted: exact revision, recipient, account and fresh challenge",
+  "request": {
+    "action_reference_hash": "2339f65f8a41d409763fb5fea68db202080de3aa67df8701da590ad0beb496f9",
+    "aud": "https://shop.example",
+    "binding_profile": "synthetic-dual-reference-v1",
+    "expires_at": "2026-12-29T16:05:00Z",
+    "iss": "https://verifier.example",
+    "mock": true,
+    "nonce": "n_synth1",
+    "operation_hash": "uKQpTkW6F3bq0euM0Y_VuhpTSCyoiRFLiG9pJTMhrWQ",
+    "operation_id": "fresh_mock_order",
+    "requested_at": 1798559990,
+    "revision": "fresh_rev1",
+    "sub": "acct_synth"
+  },
+  "signed_mock_token": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy10ZXN0IiwidHlwIjoicG9wcHktYXNzdXJhbmNlK2p3dCJ9.eyJhY3Rpb25fcmVmZXJlbmNlX2hhc2giOiIyMzM5ZjY1ZjhhNDFkNDA5NzYzZmI1ZmVhNjhkYjIwMjA4MGRlM2FhNjdkZjg3MDFkYTU5MGFkMGJlYjQ5NmY5IiwiYW5zd2VyIjp7Im91dGNvbWUiOiJ5ZXMifSwiYXBwcm92YWxfcmVjb3JkX2RpZ2VzdCI6IjY4NDVjZmUwMzg3ODEwNjI0NWUyZWNhNTE3ZmNlMDUwNTIzYmYzMGFmODMzODY0MTZlYWZlMmE0NjYwMDdjMzQiLCJhdWQiOiJodHRwczovL3Nob3AuZXhhbXBsZSIsImJpbmRpbmdfcHJvZmlsZSI6InN5bnRoZXRpYy1kdWFsLXJlZmVyZW5jZS12MSIsImV4cGlyZXNfYXQiOiIyMDI2LTEyLTI5VDE2OjA1OjAwWiIsImlhdCI6MTc5ODU2MDAwMCwiaXNzIjoiaHR0cHM6Ly92ZXJpZmllci5leGFtcGxlIiwianRpIjoibW9ja182ODQ1Y2ZlMDM4NzgxMDYyNDVlMmVjYTUxN2ZjZTA1MDUyM2JmMzBhZjgzMzg2NDE2ZWFmZTJhNDY2MDA3YzM0IiwibW9jayI6dHJ1ZSwibm9uY2UiOiJuX3N5bnRoMSIsIm9wZXJhdGlvbl9oYXNoIjoidUtRcFRrVzZGM2JxMGV1TTBZX1Z1aHBUU0N5b2lSRkxpRzlwSlRNaHJXUSIsIm9wZXJhdGlvbl9pZCI6ImZyZXNoX21vY2tfb3JkZXIiLCJyZXF1ZXN0ZWRfYXQiOjE3OTg1NTk5OTAsInJldmlzaW9uIjoiZnJlc2hfcmV2MSIsInN1YiI6ImFjY3Rfc3ludGgifQ.KUSa1gvOeNd7B1nkuDkb1AquMNPDTaHwuhOgYtkfso5sG_1w7GvwOkU9zIzh2GUgRHZl1j0JQrL3DUlj8itmjw"
+}

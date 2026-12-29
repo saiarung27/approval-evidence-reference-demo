@@ -1,0 +1,31 @@
+{
+  "operation_approved": {
+    "operation_id": "pay_synth1",
+    "revision": "rev_1",
+    "summary": "Send $12.50 to Northgate Builders.",
+    "terms": {
+      "payee": "Northgate Builders",
+      "amount": {
+        "amount": "12.50",
+        "currency": "USD"
+      }
+    },
+    "expires_at": "2026-12-29T21:00:00Z"
+  },
+  "operation_hash": "VGAXzo6d-f9HQPGaQQleEKwwkgkf47FnSxIXXgH81kc",
+  "evidence": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy10ZXN0IiwidHlwIjoicG9wcHktYXNzdXJhbmNlK2p3dCJ9.eyJhbnN3ZXIiOnsib3V0Y29tZSI6InllcyJ9LCJhdWQiOiJodHRwczovL3Nob3AuZXhhbXBsZSIsImlhdCI6MTc5ODU2MDAwMCwiaXNzIjoiaHR0cHM6Ly92ZXJpZmllci5leGFtcGxlIiwianRpIjoiYXR0X3N5bnRoMSIsIm1vY2siOnRydWUsIm5vbmNlIjoibl9zeW50aDEiLCJvcGVyYXRpb25faGFzaCI6IlZHQVh6bzZkLWY5SFFQR2FRUWxlRUt3d2tna2Y0N0ZuU3hJWFhnSDgxa2MiLCJvcGVyYXRpb25faWQiOiJwYXlfc3ludGgxIiwicmV2aXNpb24iOiJyZXZfMSIsInN1YiI6ImFjY3Rfc3ludGgifQ.ywreY7q6S-AndrdZUbWyuYHydmI1KZ3BCYhTZ6OWOjM4h5EUZSDnEHAa39yBFz7lLsEcY4i7YyK7MIDPd2-chA",
+  "operation_changed": {
+    "operation_id": "pay_synth1",
+    "revision": "rev_2",
+    "summary": "Send $14.00 to Northgate Builders.",
+    "terms": {
+      "payee": "Northgate Builders",
+      "amount": {
+        "amount": "14.00",
+        "currency": "USD"
+      }
+    },
+    "expires_at": "2026-12-29T21:00:00Z"
+  },
+  "changed_hash": "_rIoc6w2e9dZclRpe7QpoePgJVXLn0-D1APZ1DTmEHI"
+}

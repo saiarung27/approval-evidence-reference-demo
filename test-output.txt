@@ -1,0 +1,55 @@
+test_bad_amounts_rejected (test_action_reference.TestActionReference.test_bad_amounts_rejected) ... ok
+test_changed_machine_fields_change_reference (test_action_reference.TestActionReference.test_changed_machine_fields_change_reference) ... ok
+test_decimal_string_to_integer_minor_units (test_action_reference.TestActionReference.test_decimal_string_to_integer_minor_units) ... ok
+test_non_usd_refused (test_action_reference.TestActionReference.test_non_usd_refused) ... ok
+test_unmapped_terms_refused (test_action_reference.TestActionReference.test_unmapped_terms_refused) ... ok
+test_14_with_old_evidence_rejected (test_example.TestBinding.test_14_with_old_evidence_rejected) ... ok
+test_before_request_rejected (test_example.TestBinding.test_before_request_rejected) ... ok
+test_different_jti_same_check_rejected (test_example.TestBinding.test_different_jti_same_check_rejected) ... ok
+test_duplicate_json_properties_refused (test_example.TestBinding.test_duplicate_json_properties_refused) ... ok
+test_duplicate_no_new_acceptance (test_example.TestBinding.test_duplicate_no_new_acceptance) ... ok
+test_expired_evidence_rejected (test_example.TestBinding.test_expired_evidence_rejected) ... ok
+test_future_issued_rejected (test_example.TestBinding.test_future_issued_rejected) ... ok
+test_hash_stable_and_amount_sensitive (test_example.TestBinding.test_hash_stable_and_amount_sensitive) ... ok
+test_invalid_iat_and_jti (test_example.TestBinding.test_invalid_iat_and_jti) ... ok
+test_issued_at_expiry_rejected (test_example.TestBinding.test_issued_at_expiry_rejected) ... ok
+test_jti_cannot_be_reused_on_another_check (test_example.TestBinding.test_jti_cannot_be_reused_on_another_check) ... ok
+test_missing_or_nonboolean_mock_marker_rejected (test_example.TestBinding.test_missing_or_nonboolean_mock_marker_rejected) ... ok
+test_operation_expired (test_example.TestBinding.test_operation_expired) ... ok
+test_published_issue_74_reference_vector (test_example.TestBinding.test_published_issue_74_reference_vector) ... ok
+test_restart_idempotence (test_example.TestBinding.test_restart_idempotence) ... ok
+test_restricted_canonical_json (test_example.TestBinding.test_restricted_canonical_json) ... ok
+test_same_jti_different_signed_bytes_rejected (test_example.TestBinding.test_same_jti_different_signed_bytes_rejected) ... ok
+test_same_revision_amount_tamper_rejected_by_hash (test_example.TestBinding.test_same_revision_amount_tamper_rejected_by_hash) ... ok
+test_signed_no_unsure_or_missing_answer_rejected (test_example.TestBinding.test_signed_no_unsure_or_missing_answer_rejected) ... ok
+test_summary_rewording_changes_hash (test_example.TestBinding.test_summary_rewording_changes_hash) ... ok
+test_two_concurrent_distinct_attestations_only_one_acceptance (test_example.TestBinding.test_two_concurrent_distinct_attestations_only_one_acceptance) ... ok
+test_unsigned_or_malformed (test_example.TestBinding.test_unsigned_or_malformed) ... ok
+test_valid_1250_passes (test_example.TestBinding.test_valid_1250_passes) ... ok
+test_wrong_account (test_example.TestBinding.test_wrong_account) ... ok
+test_wrong_header (test_example.TestBinding.test_wrong_header) ... ok
+test_wrong_issuer (test_example.TestBinding.test_wrong_issuer) ... ok
+test_wrong_nonce_and_tamper_rejected (test_example.TestBinding.test_wrong_nonce_and_tamper_rejected) ... ok
+test_wrong_operation (test_example.TestBinding.test_wrong_operation) ... ok
+test_wrong_recipient_rejected (test_example.TestBinding.test_wrong_recipient_rejected) ... ok
+test_challenge_cannot_be_rebound (test_fresh_binding.TestFreshBinding.test_challenge_cannot_be_rebound) ... ok
+test_changed_display_not_recorded (test_fresh_binding.TestFreshBinding.test_changed_display_not_recorded) ... ok
+test_changed_see_reference_signed_but_rejected (test_fresh_binding.TestFreshBinding.test_changed_see_reference_signed_but_rejected) ... ok
+test_correct_fresh_mock_record (test_fresh_binding.TestFreshBinding.test_correct_fresh_mock_record) ... ok
+test_denied_and_unsure_no_token (test_fresh_binding.TestFreshBinding.test_denied_and_unsure_no_token) ... ok
+test_different_record_digest_signed_but_rejected (test_fresh_binding.TestFreshBinding.test_different_record_digest_signed_but_rejected) ... ok
+test_legacy_profile_cannot_be_promoted (test_fresh_binding.TestFreshBinding.test_legacy_profile_cannot_be_promoted) ... ok
+test_missing_signed_expiry_or_profile (test_fresh_binding.TestFreshBinding.test_missing_signed_expiry_or_profile) ... ok
+test_new_revision_and_bad_reused_revision (test_fresh_binding.TestFreshBinding.test_new_revision_and_bad_reused_revision) ... ok
+test_no_legacy_downgrade (test_fresh_binding.TestFreshBinding.test_no_legacy_downgrade) ... ok
+test_no_unsigned_or_unrecorded_approval (test_fresh_binding.TestFreshBinding.test_no_unsigned_or_unrecorded_approval) ... ok
+test_old_answer_or_expired (test_fresh_binding.TestFreshBinding.test_old_answer_or_expired) ... ok
+test_restart_reissues_same_record (test_fresh_binding.TestFreshBinding.test_restart_reissues_same_record) ... ok
+test_signature_failure_preserves_record_and_retry (test_fresh_binding.TestFreshBinding.test_signature_failure_preserves_record_and_retry) ... ok
+test_signed_wrong_request_time (test_fresh_binding.TestFreshBinding.test_signed_wrong_request_time) ... ok
+test_wrong_recipient_account_nonce (test_fresh_binding.TestFreshBinding.test_wrong_recipient_account_nonce) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.105s
+
+OK
