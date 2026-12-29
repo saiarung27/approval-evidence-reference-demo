@@ -139,7 +139,8 @@ def main():
         changed=fresh_operation("14.00","fresh_rev2")
         new_ok,new_why=company.verify(changed,token)
         same_ok,same_why=company.verify(fresh_operation("14.00","fresh_rev1"),token)
-        assert ok and not new_ok and not same_ok
+        if not ok or new_ok or same_ok:
+            raise RuntimeError("synthetic approval binding failed")
         print(json.dumps({"request":request,"mock_record":record,"signed_mock_token":token,
                           "original_verification":why,"changed_revision":new_why,
                           "changed_amount_same_revision":same_why,

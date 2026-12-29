@@ -32,14 +32,19 @@ Python 3 with the pinned cryptography dependency:
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install --only-binary=:all: --require-hashes --no-deps -r requirements.txt
+python -m pip check
 python example.py
 python fresh_binding.py
-python -m unittest -v
+python tools/check.py
+python -O tools/check.py
 ```
 
 The commands run offline after dependency installation. The generated
-examples and test outputs are included. The fixture signer uses an openly
+examples and a normalized test transcript are included. The local
+checks replay both examples and the recorded transcript exactly (elapsed
+test time excluded), check SHA256SUMS and reject unexpected Python
+socket/DNS calls during fixture replay. The fixture signer uses an openly
 known P-256 scalar, so deterministic signatures are reproducible. Never
 use these keys, identifiers, nonce values or trust configuration for
 anything real.
@@ -79,3 +84,17 @@ attestation without disclosing the full owner's mandate?
 
 See the local test transcript. This is a discussion fixture, not a
 specification, audited security product, or production-ready library.
+
+## Maintenance and distribution
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and
+[RELEASING.md](RELEASING.md). This is a private-review artifact; the
+owner must confirm distribution rights and separately approve public
+release and any upstream feedback. The upstream protocol accepts issue discussion
+and uses separate contribution and feedback license terms. No public
+contribution, conformance validation or hosted CI result is claimed.
+
+## License
+
+This standalone demo is licensed under [Apache License 2.0](LICENSE).
+The protocol name identifies the subject of this experiment, not an affiliation or endorsement.

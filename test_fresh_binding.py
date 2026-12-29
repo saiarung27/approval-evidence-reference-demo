@@ -34,7 +34,7 @@ class TestFreshBinding(unittest.TestCase):
         token=self.token()
         self.rejects(token,"revision mismatch",fresh_operation("14.00","fresh_rev2"))
         self.rejects(token,"operation_hash mismatch",fresh_operation("14.00","fresh_rev1"))
-    def test_changed_see_reference_signed_but_rejected(self):
+    def test_changed_action_reference_signed_but_rejected(self):
         body=self.body();body["action_reference_hash"]="0"*64
         self.rejects(sign_evidence(body),"approval-service action hash mismatch")
     def test_different_record_digest_signed_but_rejected(self):
